@@ -1,6 +1,7 @@
 ## Sources
 - [Concepts of Functional Programming](https://medium.com/the-renaissance-developer/concepts-of-functional-programming-in-javascript-6bc84220d2aa)
 - [Refactoring JS for Performance and Readability](https://dev.to/healeycodes/refactoring-javascript-for-performance-and-readability-with-examples-1hec)
+- [Recursion in Functional JS](https://www.sitepoint.com/recursion-functional-javascript/)
 
 ## Functional Programming
 
@@ -22,4 +23,5 @@ There is also the idea of functions as being **first-class entities**, which mea
 
 ## New Concepts!
 **Recursion** | a technique for iterating over an operation by having a function call itself repeatedly until it arrives at a result. Most loops can be rewritten in a recursive style, and in some functional languages this approach to looping is the default
+
 **Hash Functions** | Used to map a given key to a location in the hash table
